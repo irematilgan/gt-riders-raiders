@@ -1,1 +1,1 @@
-# gt-riders-raiders
+# Riders vs Raiders Game Simulation
