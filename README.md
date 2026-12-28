@@ -5,8 +5,9 @@ engine. Their play is compared with reference players and with the equilibrium o
 a reduced version of the game.
 
 **Picking up the work?** Start with [docs/PLAN.md](docs/PLAN.md): it says what is
-done and what comes next. Rule choices are in [docs/DECISIONS.md](docs/DECISIONS.md)
-and the engine is explained in [docs/ENGINE.md](docs/ENGINE.md).
+done and what comes next. The conditions the results depend on are in
+[docs/ASSUMPTIONS.md](docs/ASSUMPTIONS.md), the reasons for rule choices in
+[docs/DECISIONS.md](docs/DECISIONS.md), and the engine is explained in [docs/ENGINE.md](docs/ENGINE.md).
 
 ## Setup
 

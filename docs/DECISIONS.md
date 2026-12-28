@@ -38,12 +38,12 @@ The rulebook states the limit as four consecutive turns without a capture, and a
 as four consecutive uses of option B. These differ only when the double opening is
 involved. Turns are counted, so five uses of option B can precede a stalemate.
 
-## D5. A matching third Raider is always captured
+## D5. A matching third Raider is always captured (open)
 
 In a double capture such as 5 + 19 = 4 × 6 = 24, the 24 is taken as well whenever it
 is in hand or on the table. The rulebook says it "becomes loot too" on p. 15 but
 "can be captured too" on p. 18. The p. 15 wording is followed, so the player cannot
-decline it.
+decline it. This is still to be confirmed.
 
 ## D6. A deal in which neither hand holds a Rider is redealt
 
